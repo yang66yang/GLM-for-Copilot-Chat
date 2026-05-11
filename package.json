@@ -1,0 +1,189 @@
+{
+	"name": "glm-for-copilot",
+	"displayName": "GLM for Copilot Chat",
+	"description": "Pick GLM-5.1, GLM-5-Turbo, GLM-4.7 & GLM-4.5-Air from the Copilot Chat model picker. Thinking mode, agent tools — zero config, BYOK.",
+	"icon": "resources/icon.png",
+	"version": "0.1.0",
+	"publisher": "Vizards",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Vizards/glm-for-copilot"
+	},
+	"engines": {
+		"vscode": "^1.116.0",
+		"node": ">=24"
+	},
+	"extensionDependencies": [
+		"github.copilot-chat"
+	],
+	"extensionKind": [
+		"workspace"
+	],
+	"categories": [
+		"AI",
+		"Chat",
+		"Programming Languages"
+	],
+	"keywords": [
+		"glm",
+		"glm-5",
+		"zhipu",
+		"zhipu ai",
+		"copilot",
+		"github copilot",
+		"copilot chat",
+		"byok",
+		"language model",
+		"thinking",
+		"reasoning",
+		"ai",
+		"chat"
+	],
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"enabledApiProposals": [],
+	"main": "./out/extension.js",
+	"contributes": {
+		"languageModelChatProviders": [
+			{
+				"vendor": "zhipu",
+				"displayName": "GLM"
+			}
+		],
+		"commands": [
+			{
+				"command": "glm-copilot.setApiKey",
+				"title": "%glm-copilot.command.setApiKey%"
+			},
+			{
+				"command": "glm-copilot.getApiKey",
+				"title": "%glm-copilot.command.getApiKey%"
+			},
+			{
+				"command": "glm-copilot.clearApiKey",
+				"title": "%glm-copilot.command.clearApiKey%"
+			},
+			{
+				"command": "glm-copilot.setVisionModel",
+				"title": "%glm-copilot.command.setVisionModel%"
+			},
+			{
+				"command": "glm-copilot.openSettings",
+				"title": "%glm-copilot.command.openSettings%"
+			},
+			{
+				"command": "glm-copilot.showLogs",
+				"title": "%glm-copilot.command.showLogs%"
+			}
+		],
+		"walkthroughs": [
+			{
+				"id": "glmGettingStarted",
+				"title": "%glm-copilot.walkthrough.title%",
+				"description": "%glm-copilot.walkthrough.description%",
+				"steps": [
+					{
+						"id": "setApiKey",
+						"title": "%glm-copilot.walkthrough.setApiKey.title%",
+						"description": "%glm-copilot.walkthrough.setApiKey.description%",
+						"media": {
+							"markdown": "resources/walkthrough/set-api-key.md"
+						},
+						"completionEvents": [
+							"onCommand:glm-copilot.setApiKey"
+						]
+					},
+					{
+						"id": "showModels",
+						"title": "%glm-copilot.walkthrough.showModels.title%",
+						"description": "%glm-copilot.walkthrough.showModels.description%",
+						"media": {
+							"markdown": "resources/walkthrough/show-models.md"
+						}
+					}
+				]
+			}
+		],
+		"configuration": {
+			"title": "%glm-copilot.config.title%",
+			"properties": {
+				"glm-copilot.baseUrl": {
+					"type": "string",
+					"default": "https://open.bigmodel.cn/api/coding/paas/v4",
+					"description": "%glm-copilot.config.baseUrl.description%"
+				},
+				"glm-copilot.maxTokens": {
+					"type": "number",
+					"default": 0,
+					"minimum": 0,
+					"description": "%glm-copilot.config.maxTokens.description%"
+				},
+				"glm-copilot.debug": {
+					"type": "boolean",
+					"default": false,
+					"description": "%glm-copilot.config.debug.description%"
+				},
+				"glm-copilot.modelIdOverrides": {
+					"type": "object",
+					"default": {
+						"glm-5.1": "glm-5.1",
+						"glm-5-turbo": "glm-5-turbo",
+						"glm-4.7": "glm-4.7",
+						"glm-4.5-air": "glm-4.5-air"
+					},
+					"description": "%glm-copilot.config.modelIdOverrides.description%",
+					"additionalProperties": false,
+					"properties": {
+						"glm-5.1": {
+							"type": "string",
+							"description": "%glm-copilot.config.modelIdOverrides.glm-5.1.description%"
+						},
+						"glm-5-turbo": {
+							"type": "string",
+							"description": "%glm-copilot.config.modelIdOverrides.glm-5-turbo.description%"
+						},
+						"glm-4.7": {
+							"type": "string",
+							"description": "%glm-copilot.config.modelIdOverrides.glm-4.7.description%"
+						},
+						"glm-4.5-air": {
+							"type": "string",
+							"description": "%glm-copilot.config.modelIdOverrides.glm-4.5-air.description%"
+						}
+					}
+				},
+				"glm-copilot.visionModel": {
+					"type": "string",
+					"default": "",
+					"description": "%glm-copilot.config.visionModel.description%"
+				},
+				"glm-copilot.visionPrompt": {
+					"type": "string",
+					"editPresentation": "multilineText",
+					"default": "Describe the visual contents of this image in detail, including any text, objects, people, or context that would be relevant for understanding it. Focus on factual visual elements.",
+					"description": "%glm-copilot.config.visionPrompt.description%"
+				}
+			}
+		}
+	},
+	"scripts": {
+		"clean": "node -e \"require('node:fs').rmSync('out', { recursive: true, force: true, maxRetries: process.platform === 'win32' ? 10 : 0 })\"",
+		"vscode:prepublish": "npm run compile",
+		"compile": "npm run clean && tsc -p ./",
+		"watch": "npm run clean && tsc -watch -p ./",
+		"lint": "oxlint",
+		"format": "oxfmt --write src/",
+		"format:check": "oxfmt --check src/",
+		"package": "vsce package -o dist/",
+		"publish": "vsce publish",
+		"login": "vsce login Vizards"
+	},
+	"devDependencies": {
+		"@types/node": "^25.6.0",
+		"@types/vscode": "^1.116.0",
+		"@vscode/vsce": "^3.9.1",
+		"typescript": "^6.0.3"
+	}
+}
