@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
-			<Identity Language="en-US" Id="glm-for-copilot" Version="0.1.0" Publisher="Vizards" />
+			<Identity Language="en-US" Id="glm-for-copilot" Version="0.1.0" Publisher="yang66yang" />
 			<DisplayName>GLM for Copilot Chat</DisplayName>
 			<Description xml:space="preserve">Pick GLM-5.1, GLM-5-Turbo, GLM-4.7 &amp; GLM-4.5-Air from the Copilot Chat model picker. Thinking mode, agent tools — zero config, BYOK.</Description>
 			<Tags>glm,zhipu,zhipu ai,copilot,github copilot,copilot chat,byok,language model,thinking,reasoning,ai,chat,language-models</Tags>
@@ -18,11 +18,11 @@
 
 				<Property Id="Microsoft.VisualStudio.Code.ExecutesCode" Value="true" />
 
-				<Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="https://github.com/Vizards/glm-for-copilot.git" />
-				<Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="https://github.com/Vizards/glm-for-copilot.git" />
-				<Property Id="Microsoft.VisualStudio.Services.Links.GitHub" Value="https://github.com/Vizards/glm-for-copilot.git" />
-				<Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="https://github.com/Vizards/glm-for-copilot/issues" />
-				<Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="https://github.com/Vizards/glm-for-copilot#readme" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="https://github.com/yang66yang/GLM-for-Copilot-Chat.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="https://github.com/yang66yang/GLM-for-Copilot-Chat.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.GitHub" Value="https://github.com/yang66yang/GLM-for-Copilot-Chat.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="https://github.com/yang66yang/GLM-for-Copilot-Chat/issues" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="https://github.com/yang66yang/GLM-for-Copilot-Chat#readme" />
 
 				<Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true" />
 				<Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>

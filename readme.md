@@ -38,3 +38,15 @@ Pick **GLM-5.1**, **GLM-5 Turbo**, **GLM-4.7**, and **GLM-4.5 Air** from the Cop
 ## License
 
 MIT
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/yang66yang/GLM-for-Copilot-Chat?style=social" alt="GitHub stars">
+  <img src="https://img.shields.io/github/forks/yang66yang/GLM-for-Copilot-Chat?style=social" alt="GitHub forks">
+  <img src="https://img.shields.io/github/license/yang66yang/GLM-for-Copilot-Chat" alt="License">
+  <img src="https://img.shields.io/github/v/tag/yang66yang/GLM-for-Copilot-Chat?label=version" alt="Version">
+  <img src="https://img.shields.io/github/last-commit/yang66yang/GLM-for-Copilot-Chat" alt="Last Commit">
+  <img src="https://img.shields.io/github/issues/yang66yang/GLM-for-Copilot-Chat" alt="Issues">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=yang66yang.GLM-for-Copilot-Chat" alt="Visitors">
+</p>
