@@ -50,3 +50,7 @@ MIT
   <img src="https://img.shields.io/github/issues/yang66yang/GLM-for-Copilot-Chat" alt="Issues">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=yang66yang.GLM-for-Copilot-Chat" alt="Visitors">
 </p>
+
+<p align="center">
+  <img src="https://api.star-history.com/svg?repos=yang66yang/GLM-for-Copilot-Chat&type=Date" alt="Star History" width="600">
+</p>
